@@ -1,0 +1,21 @@
+creator_did = ivo://gamma-sky.local/P/HGPS/flux-sensitivity-selected-v1
+obs_title = HGPS >1 TeV aperture flux · sensitivity <2.5% Crab
+obs_copyright = H.E.S.S. Collaboration 2018, A&A 612, A1; cite the paper
+dataproduct_type = image
+hips_version = 1.4
+hips_release_date = 2026-12-05T15:12Z
+hips_status = public master unclonable
+hips_tile_format = fits
+hips_order = 3
+hips_order_min = 0
+hips_frame = galactic
+hips_tile_width = 512
+hips_pixel_bitpix = -32
+hips_data_range = -3.0553338e-13 1.8758328e-12
+hips_bunit = cm-2 s-1
+hips_sampling = nearest
+obs_regime = Gamma-ray
+obs_collection = HGPS
+bib_reference = 10.1051/0004-6361/201732098
+hips_processing = Display-only nearest sampling of HGPS v1 CAR image; original WCS FITS is scientific master; float32 values with the mantissa rounded to 6 bits (relative error <= 0.78 %), FITS GZIP_2 tile compression (lossless)
+hips_pixel_cut = 0 3.311273998052e-13
